@@ -38,7 +38,7 @@ const loginUserIntoDB = async(payload : IUserLoginAuth)=> {
     }
     const accessToken = Jwt.sign(jwtPayload,
         // genarate secrate
-        config.secrate_key as string, 
+        config.jwt_secrate as string, 
         {expiresIn : "1d"}
     );
 

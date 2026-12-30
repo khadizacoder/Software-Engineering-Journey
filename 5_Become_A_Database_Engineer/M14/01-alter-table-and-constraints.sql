@@ -1,3 +1,5 @@
+-- 14-1: ALTER Table & Constraints
+
 create database school encoding(UTF8);
 
 create table if not exists employe(

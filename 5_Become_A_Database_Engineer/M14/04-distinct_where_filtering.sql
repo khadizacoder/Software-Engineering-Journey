@@ -70,3 +70,28 @@ where salary is not null;
 select distinct department from employees
 where salary > 60000
 order by department desc;
+
+
+-- Step 8: Hands-on Practice
+
+-- Task 1: Unique department gulo dekhao, A-Z sort.
+select distinct department from employees
+order by department asc;
+
+-- Task 2: IT department er employee, salary boro theke chhoto.
+select * from employees
+where department = 'Engineering'
+order by salary desc;
+
+-- Task 3: Salary 40000–60000 er moddhe, name A-Z.
+select * from employees
+where salary between 40000 and 60000
+order by name asc;
+
+-- Task 4: HR ba Finance department, salary 40000 er beshi.
+select * from employees
+where (department = 'HR' or department = 'Finance') and salary > 40000;
+
+-- Task 5: Name 'a' diye shesh hoy emon employee.
+select * from employees
+where name like '%a'

@@ -16,7 +16,7 @@ create table if not exists book_logs(
   action_code char(5) check(length(action_code) = 5),
   description text,
   log_date date,
-  created_at timestamptz default now()
+  created_at timestamptz default now() -- current
 );
 
 -- Task 3: Column Constraints (PG স্টাইল)
